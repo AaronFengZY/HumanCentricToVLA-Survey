@@ -91,6 +91,7 @@ We also curate human-video datasets along two axes: whether they provide explici
 | [VPP](https://arxiv.org/abs/2412.14803)         | 2024-12 |
 | [FLARE](https://arxiv.org/abs/2505.15659)       | 2025-05 |
 | [mimic-video](https://arxiv.org/abs/2512.15692) | 2025-12 |
+| [Ego2Dex](https://arxiv.org/abs/2612.39252)     | 2026-12 |
 
 
 ### (III) Explicit 2D
